@@ -1,0 +1,10 @@
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+outputs/
+data/human_review_sampling_pool.csv
+data/human_review_sampling_pool_summary.json
+data/category_sources/
