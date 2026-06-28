@@ -69,7 +69,7 @@ If you use this dataset or code, please cite this repository:
 ```bibtex
 @misc{synthetic_review_benchmark,
   title        = {Synthetic Review Benchmark},
-  author       = {Giray, {\"O}zg{\"u}r and Lif, Baran and Osmano{\u{g}}lu, Murat},
+  author       = {Giray, Ozgur and Lif, Baran and Osmanoglu, Murat},
   year         = {2026},
   howpublished = {\url{https://github.com/ozgurgiray/synthetic-review-benchmark}}
 }
